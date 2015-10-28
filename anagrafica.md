@@ -1,1 +1,1 @@
-![](https://diardi.websitewelcome.com:2083/cpsess2482865334/viewer/home%2ffblabs%2fpublic_html%2fsancon/anagrafica.gif)
+![](https://fblabs.eu/images/anagrafica.gif)
