@@ -1,1 +1,1 @@
-![](https://fblabs.eu/images/anagrafica.gif)
+![](https://fblabs.eu/hamlet-mod/wiki-images/anagrafica.gif)
